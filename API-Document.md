@@ -8,7 +8,7 @@
 |------|------|------|
 |code  | Number |코드|
 |error  | String |에러 메세지|
-
+---
 
 ## **1. 음악 플레이리스트 추천 질의**
 HTTP METHOD|URL|
@@ -146,3 +146,12 @@ HTTP METHOD|URL|
 
 ## **4. 리뷰 및 평점 업데이트**
 
+HTTP METHOD|URL|
+|------|---|
+|PUT|http://{server_ip}/gptApi/review|
+
+### **4.1. Request**
+
+### **4.2. Response**
+
+### **4.3. Example**
