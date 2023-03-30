@@ -102,7 +102,7 @@ HTTP METHOD|URL|
 ### **3.1. Request**
 | Name | Type | Description | Mandatory |
 |------|------|------|-----|
-|lastPlayListId  | Number | 마지막 ID 값| Y|
+|lastPlayListId  | Number | 마지막 id 값| Y|
 
 ### **3.2. Response**
 | Name | Type | Description |
@@ -151,7 +151,15 @@ HTTP METHOD|URL|
 |PUT|http://{server_ip}/gptApi/review|
 
 ### **4.1. Request**
+| Name | Type | Description | Mandatory |
+|------|------|------|-----|
+|id  | Number | id 값| Y|
+|star  | Number | 평점| Y|
+|review  | String | 리뷰| N|
 
 ### **4.2. Response**
 
+
 ### **4.3. Example**
+
+
