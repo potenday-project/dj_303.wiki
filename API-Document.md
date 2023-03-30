@@ -92,3 +92,57 @@ HTTP METHOD|URL|
 }
 ```
 ---
+
+## **3. 모든 플레이리스트 목록 조회**
+
+HTTP METHOD|URL|
+|------|---|
+|GET|http://{server_ip}/gptApi/feed|
+
+### **3.1. Request**
+| Name | Type | Description | Mandatory |
+|------|------|------|-----|
+|lastPlayListId  | Number | 마지막 ID 값| Y|
+
+### **3.2. Response**
+| Name | Type | Description |
+|------|------|------|
+| list  | Array | 플레이 리스트 |
+| list[].id  | Number | id 값 |
+| list[].singer  | String | 가수 이름  |
+| list[].song  | String | 노래 제목 |
+| size  | Number | limit 리스트 개수  |
+| totalElements  | Number | 전체 리스트 개수  |
+| last  | Boolean | 마지막 페이지 여부  |
+
+
+### **3.3. Example**
+- Request :
+`http://{server_ip}/gptAPI/feed?lastPlayListId=11`
+
+- Response 
+```json
+{
+    "list": [
+        {
+            "id": 10,
+            "singer": "OneRepublic",
+            "song": "I Ain't Worried"
+        },
+          ...
+        {
+            "id": 1,
+            "singer": "윤하",
+            "song": "사건의 지평선"
+        }
+    ],
+    "size": 10,
+    "totalElements": 10,
+    "last": true
+}
+```
+---
+
+
+## **4. 리뷰 및 평점 업데이트**
+
